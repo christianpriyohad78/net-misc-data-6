@@ -1,0 +1,87 @@
+{
+  "title": "Don't Look Up",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Don't Look Up.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 2059,
+      "default": true
+    },
+    {
+      "id": "indonesia_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesia_forced.vtt",
+      "sourceFile": "internal#s:3 (mov_text)",
+      "cues": 152,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 2343,
+      "default": false
+    },
+    {
+      "id": "japanese_forced",
+      "lang": "ja",
+      "label": "Japanese (Forced)",
+      "file": "subs/japanese_forced.vtt",
+      "sourceFile": "internal#s:4 (mov_text)",
+      "cues": 102,
+      "default": false
+    },
+    {
+      "id": "chinese",
+      "lang": "zh",
+      "label": "Chinese",
+      "file": "subs/chinese.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 2070,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt11286314",
+  "createdAt": "2026-12-19T22:59:43Z",
+  "imdbId": "tt11286314",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    },
+    {
+      "id": "audio_zh",
+      "lang": "zh",
+      "label": "Chinese",
+      "default": false,
+      "uri": "audio_zh/index.m3u8"
+    }
+  ]
+}
